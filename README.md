@@ -683,31 +683,7 @@ python D:\工作\Sensus车机\OpenIHU\sdk\tools\ihu-vbf.py unpack <app.vbf> <out
 4. 只有 HDD3 目录但 tile 不行 → 查 Qt/QML/IVIExtension 或 native 路线，不再改 VBF。
 5. 所有结论标注日期与证据；旧 README 若与本文冲突，以本文最新核对/带日期章节为准。
 
-### 12.3 关键截图（内嵌）
 
-以下图片已放在本仓库根目录（原图来自用户上传/此前交付）：
-
-![OpenSensus HDD3 app 目录](01_OpenSensus_HDD3_app.jpg)
-
-**图 A**：已安装 OpenSensus 的 `\HDD3\Qt\0xdb305aa4\app`；有 qml/、SpaComponents/、icon.png 与 `HelloSensus_boot.log`。
-
-![FindParking HDD3 app 目录](02_FindParking_HDD3_app.jpg)
-
-**图 B**：商店安装的 FindParking 的 `\HDD3\Qt\0x00000035\app`；EXE 1.7 MB、ManifestFile.ini 13.6 KB、有 qml/ 与 SpaComponents/。
-
-![USB ZIP → HDD7\\apl 流程](03_USB_zip_HDD7_flow.png)
-
-**图 C**：USB 选择 zip → 复制到 `\HDD7\apl\` → 获取 PackageID → **调用 NotifyInstall** → 等待系统安装结果。
-
-![NotifyInstall → InstallRequest 流程](04_NotifyInstall_InstallRequest_flow.png)
-
-**图 D**：NotifyInstall → InstallRequest → UnZipTemporary → 读取 ManifestFile.ini → 后续安装及注册。
-
-![箭头：复制这一步就要通知 Qt](05_arrow_notify_qt.jpg)
-
-**图 E**：用户标注“复制到 \HDD7\apl 这一步就要通知 qt（QtArbiter）”。
-
-> 注：本文的 DOCX 版本也内嵌了以上 5 张图；若 Markdown 阅读器不支持相对图片路径，可直接打开同目录的 5 张图片或对应的原始附件。
 
 ### 12.4 本次整理新增/改动
 
